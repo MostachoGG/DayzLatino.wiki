@@ -1,2 +1,2 @@
-Welcome to the DayzLatino wiki!
-![](https://media.discordapp.net/attachments/773986822719275049/1038962667303481404/Paso_1.png)
+![](https://cdn.discordapp.com/attachments/1039325483344609321/1039325782205542430/Paso_1.png)
+![](https://media.discordapp.net/attachments/1039325483344609321/1039325782205542430/Paso_1.png)
